@@ -1,11 +1,22 @@
 #include "include/AudioAdapter.hpp"
+#include "include/ClassAudioAdapter.hpp"
+
+#include <iostream>
+
+void PlayGameSounds(IAudioSystem& audioSystem)
+{
+	audioSystem.PlaySound("background_music.wav");
+	audioSystem.PlaySound("jump.wav");
+}
 
 int main()
 {
 	LegacyAudioEngine legacyEngine;
 	AudioAdapter adapter(legacyEngine);
-	IAudioSystem& audioSystem = adapter;
+	std::cout << "Object adapter:" << std::endl;
+	PlayGameSounds(adapter);
 
-	audioSystem.PlaySound("background_music.wav");
-	audioSystem.PlaySound("jump.wav");
+	ClassAudioAdapter classAdapter;
+	std::cout << "Class adapter:" << std::endl;
+	PlayGameSounds(classAdapter);
 }

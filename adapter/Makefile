@@ -4,7 +4,7 @@ CXX = c++
 CXXFLAGS = -Wall -Wextra -Werror -std=c++11
 
 SRCDIR = src
-SRC = main.cpp $(SRCDIR)/AudioAdapter.cpp $(SRCDIR)/LegacyAudioEngine.cpp
+SRC = main.cpp $(SRCDIR)/AudioAdapter.cpp $(SRCDIR)/ClassAudioAdapter.cpp $(SRCDIR)/LegacyAudioEngine.cpp
 
 OBJDIR = out
 OBJ = $(addprefix $(OBJDIR)/,$(SRC:.cpp=.o))
