@@ -19,8 +19,6 @@ $(OBJDIR)/%.o: %.cpp
 	@mkdir -p $(dir $@)
 	$(CXX) $(CXXFLAGS) -MMD -MP -c $< -o $@
 
--include $(DEP)
-
 clean:
 	rm -rf $(OBJDIR)
 
