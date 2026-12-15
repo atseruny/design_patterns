@@ -8,7 +8,6 @@ SRC = main.cpp $(SRCDIR)/PlayerHealth.cpp $(SRCDIR)/HealthBar.cpp $(SRCDIR)/Heal
 
 OBJDIR = out
 OBJ = $(addprefix $(OBJDIR)/,$(SRC:.cpp=.o))
-DEP = $(OBJ:.o=.d)
 
 all: $(NAME)
 

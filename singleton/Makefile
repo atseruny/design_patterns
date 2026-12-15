@@ -8,7 +8,6 @@ SRC = main.cpp $(SRCDIR)/Logger.cpp
 
 OBJDIR = out
 OBJ = $(addprefix $(OBJDIR)/,$(SRC:.cpp=.o))
-DEP = $(OBJ:.o=.d)
 
 all: $(NAME)
 

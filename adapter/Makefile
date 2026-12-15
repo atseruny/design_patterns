@@ -8,7 +8,6 @@ SRC = main.cpp $(SRCDIR)/AudioAdapter.cpp $(SRCDIR)/ClassAudioAdapter.cpp $(SRCD
 
 OBJDIR = out
 OBJ = $(addprefix $(OBJDIR)/,$(SRC:.cpp=.o))
-DEP = $(OBJ:.o=.d)
 
 all: $(NAME)
 

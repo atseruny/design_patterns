@@ -8,7 +8,6 @@ SRC = main.cpp $(SRCDIR)/Burger.cpp $(SRCDIR)/BurgerBuilder.cpp $(SRCDIR)/Chef.c
 
 OBJDIR = out
 OBJ = $(addprefix $(OBJDIR)/,$(SRC:.cpp=.o))
-DEP = $(OBJ:.o=.d)
 
 all: $(NAME)
 

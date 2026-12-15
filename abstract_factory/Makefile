@@ -9,7 +9,6 @@ SRC = main.cpp $(SRCDIR)/Tea.cpp $(SRCDIR)/Coffee.cpp \
 
 OBJDIR = out
 OBJ = $(addprefix $(OBJDIR)/,$(SRC:.cpp=.o))
-DEP = $(OBJ:.o=.d)
 
 all: $(NAME)
 
